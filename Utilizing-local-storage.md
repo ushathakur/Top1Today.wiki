@@ -1,0 +1,3 @@
+After establishing communication between different components of our extension, the next important thing was to determine how to quantify the amount of time spent on a website. For the sake of simplicity, we started with tracking the number of clicks, for example, a website with most number of clicks could be the most used website. We could then add scrolling, hovering, or videos streaming on a page as other contributing factors in determining the most used website.
+
+As a starter I tested if we were able to save and retrieve from the Chrome local storage.
