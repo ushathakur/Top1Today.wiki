@@ -1,0 +1,4 @@
+The javaScript files within the extension communicate with each other through "messaging". Content script lives in an isolated world of it's own in the context of the current web page. It can modify the DOM of the current web page and has a limited Chrome API access. In order to communicate with the extension, it uses the messaging pattern. 
+While background script is the extension's event handler, it listens to all the events important to the extension and hence, in our case, needs to listen to user clicks, scroll, hover etc. This requires background script to communicate with the content script.
+
+To better understand messaging, I created [test-repo](https://github.com/ushathakur/Chrome-Architecture-Test) just to test how the communication between content script and background script works.
